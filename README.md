@@ -4,11 +4,14 @@ Data and rasters supporting the **Risk Map of Dengue Transmission in the Metropo
 
 dengueriskcdmx (Python) is part of the [dengueverse](https://fdzul.github.io/dengueverse/), a set of R and Python packages for the analysis of dengue transmission in Mexico.
 
+Documentation: <https://fdzul.github.io/dengueriskcdmx-py/>
+
 ## Installation
 
 ```bash
 pip install dengueriskcdmx            # data loaders (GeoPandas)
 pip install "dengueriskcdmx[raster]"  # plus rasterio, to read the rasters
+pip install "dengueriskcdmx[plot]"    # plus matplotlib, for the TOPSIS and Taylor plots
 ```
 
 ## What is included
@@ -20,6 +23,9 @@ pip install "dengueriskcdmx[raster]"  # plus rasterio, to read the rasters
 | `load_ae_aegypti("external")` | External validation data, 2025 |
 | `load_aoi()` | Study area (Mexico City Metropolitan Area) |
 | `ae_raster_path(layer)` / `read_raster(layer)` | Path to / open GeoTIFF of `"aedes"`, `"dengue"` or `"risk"` |
+| `metrics_class(y_true, y_prob)` | AUC, PR-AUC, Brier, Boyce, sensitivity, specificity, TSS, accuracy, kappa and confusion counts |
+| `topsis_rank(...)` / `plot_topsis(...)` | TOPSIS ranking of models (descriptive, not a selection criterion) and its bar plot |
+| `taylor_stats(...)` / `plot_taylor(...)` | Taylor-diagram statistics and plot |
 
 Each data set has the class (`presence` / `pseudoabs`), nine predictors (`built`, `tree`, `ndvi`, `prcp`, `ia`, `ice`, `im`, `pop`, `hfp`) and the point geometry (EPSG:4326). The partition is 80/20, stratified by class, with seed 12345.
 
@@ -39,7 +45,7 @@ with dr.read_raster("risk") as r:
 
 ## Data availability
 
-The ovitrap data are included. The data on confirmed dengue cases used to fit the case model are **not** published; only the derived probability and risk rasters are provided. The Quarto code of the machine-learning workflow is in the vignettes of the R package.
+The ovitrap data are included. The data on confirmed dengue cases used to fit the case model are **not** published; only the derived probability and risk rasters are provided. The Quarto code of the machine-learning workflow is in the `workflow/` folder of the [R package](https://github.com/fdzul/dengueriskcdmx) and on its [website](https://fdzul.github.io/dengueriskcdmx/articles/ml_code_aedes.html).
 
 ## License
 
