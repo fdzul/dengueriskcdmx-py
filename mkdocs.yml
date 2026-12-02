@@ -14,18 +14,24 @@ theme:
   logo: assets/logo.png
   favicon: assets/favicon.png
   palette:
-    - scheme: default
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
       primary: custom
       accent: custom
       toggle:
         icon: material/weather-night
-        name: Dark mode
-    - scheme: slate
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
       primary: custom
       accent: custom
       toggle:
         icon: material/weather-sunny
-        name: Light mode
+        name: Switch to system preference
   font:
     text: Inter
     code: JetBrains Mono
@@ -84,3 +90,5 @@ nav:
       - How to Cite: citation.md
   - License:
       - MIT License: license.md
+  - R package: https://fdzul.github.io/dengueriskcdmx/
+  - GitHub: https://github.com/fdzul/dengueriskcdmx-py
