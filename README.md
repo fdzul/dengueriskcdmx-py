@@ -1,5 +1,6 @@
 # dengueriskcdmx (Python)
 
+[![PyPI](https://img.shields.io/pypi/v/dengueriskcdmx.svg)](https://pypi.org/project/dengueriskcdmx/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24739601.svg)](https://doi.org/10.5281/zenodo.24739601)
 
 Data and rasters supporting the **Risk Map of Dengue Transmission in the Metropolitan Area of Mexico City**. Python version of the R package [`dengueriskcdmx`](https://github.com/fdzul/dengueriskcdmx); it ships the same data sets and rasters.
