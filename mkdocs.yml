@@ -10,6 +10,7 @@ copyright: Copyright © 2026 Dzul Manzanilla, Correa-Morales, Huerta, Mejía-Gue
 
 theme:
   name: material
+  custom_dir: overrides
   language: en
   logo: assets/logo.png
   favicon: assets/favicon.png

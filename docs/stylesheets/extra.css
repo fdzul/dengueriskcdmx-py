@@ -11,3 +11,12 @@
 .md-header__button.md-logo img { height: 2rem; }
 .hero { text-align: center; }
 .hero img { max-width: 260px; height: auto; }
+
+/* header icon links (GitHub, Python, R) */
+.md-header__source.dengue-links {
+  display: flex;
+  align-items: center;
+  width: auto;
+  margin-left: 0.4rem;
+  max-width: none;
+}
