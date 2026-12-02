@@ -1,5 +1,7 @@
 # dengueriskcdmx (Python)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24739601.svg)](https://doi.org/10.5281/zenodo.24739601)
+
 Data and rasters supporting the **Risk Map of Dengue Transmission in the Metropolitan Area of Mexico City**. Python version of the R package [`dengueriskcdmx`](https://github.com/fdzul/dengueriskcdmx); it ships the same data sets and rasters.
 
 dengueriskcdmx (Python) is part of the [dengueverse](https://fdzul.github.io/dengueverse/), a set of R and Python packages for the analysis of dengue transmission in Mexico.
@@ -46,6 +48,10 @@ with dr.read_raster("risk") as r:
 ## Data availability
 
 The ovitrap data are included. The data on confirmed dengue cases used to fit the case model are **not** published; only the derived probability and risk rasters are provided. The Quarto code of the machine-learning workflow is in the `workflow/` folder of the [R package](https://github.com/fdzul/dengueriskcdmx) and on its [website](https://fdzul.github.io/dengueriskcdmx/articles/ml_code_aedes.html).
+
+## Citation
+
+Please cite the software through its Zenodo DOI, [10.5281/zenodo.24739601](https://doi.org/10.5281/zenodo.24739601) (all versions). Full citation formats are in the [documentation](https://fdzul.github.io/dengueriskcdmx-py/citation/).
 
 ## License
 
