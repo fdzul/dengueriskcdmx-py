@@ -74,7 +74,7 @@ extra:
     - icon: fontawesome/brands/github
       link: https://github.com/fdzul/dengueriskcdmx-py
     - icon: fontawesome/brands/python
-      link: https://pypi.org/project/dengueriskcdmx/
+      link: https://fdzul.github.io/dengueriskcdmx-py/
     - icon: fontawesome/brands/r-project
       link: https://fdzul.github.io/dengueriskcdmx/
 
@@ -90,5 +90,8 @@ nav:
       - How to Cite: citation.md
   - License:
       - MIT License: license.md
+  - Python package: https://fdzul.github.io/dengueriskcdmx-py/
   - R package: https://fdzul.github.io/dengueriskcdmx/
   - GitHub: https://github.com/fdzul/dengueriskcdmx-py
+    - icon: simple/pypi
+      link: https://pypi.org/project/dengueriskcdmx/
