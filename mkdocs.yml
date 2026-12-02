@@ -78,6 +78,8 @@ nav:
       - Quick Start: quickstart.md
   - Data:
       - Overview: datasets.md
+  - Evaluation:
+      - Metrics, TOPSIS and Taylor: evaluation.md
   - Citation:
       - How to Cite: citation.md
   - License:
