@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "dengueriskcdmx"
 version = "0.1.0"
-description = "Data and rasters for the dengue transmission risk map of the Mexico City Metropolitan Area (Python version of the R package dengueriskcdmx)."
+description = "Data, rasters and model-evaluation tools (classification metrics, TOPSIS, Taylor diagram) for the dengue transmission risk map of the Mexico City Metropolitan Area (Python version of the R package dengueriskcdmx)."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
@@ -19,6 +19,14 @@ authors = [
 ]
 keywords = ["dengue", "Aedes aegypti", "risk map", "Mexico City", "species distribution model", "geospatial"]
 classifiers = [
+  "Development Status :: 4 - Beta",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3",
   "License :: OSI Approved :: MIT License",
   "Intended Audience :: Science/Research",
