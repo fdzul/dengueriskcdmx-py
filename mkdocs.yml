@@ -77,6 +77,8 @@ extra:
       link: https://fdzul.github.io/dengueriskcdmx-py/
     - icon: fontawesome/brands/r-project
       link: https://fdzul.github.io/dengueriskcdmx/
+    - icon: simple/pypi
+      link: https://pypi.org/project/dengueriskcdmx/
 
 nav:
   - Home: index.md
@@ -93,5 +95,3 @@ nav:
   - Python package: https://fdzul.github.io/dengueriskcdmx-py/
   - R package: https://fdzul.github.io/dengueriskcdmx/
   - GitHub: https://github.com/fdzul/dengueriskcdmx-py
-    - icon: simple/pypi
-      link: https://pypi.org/project/dengueriskcdmx/
